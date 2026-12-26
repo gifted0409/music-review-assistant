@@ -149,7 +149,7 @@ export async function POST(
 
     // === 3단계: Gemini AI 호출 ===
     const model = gemini.getGenerativeModel({
-      model: "gemini-2.0-flash",
+      model: "gemini-3.8-flash",
       systemInstruction: buildResearchSystemPrompt(),
       generationConfig: {
         temperature: 0.3,

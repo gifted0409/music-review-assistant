@@ -49,7 +49,7 @@ export async function POST(
 
     // 4. Gemini API 호출
     const model = gemini.getGenerativeModel({
-      model: "gemini-2.0-flash",
+      model: "gemini-3.8-flash",
       systemInstruction: systemPrompt,
     });
 
@@ -63,7 +63,13 @@ export async function POST(
     let feedbackResult: FeedbackResult;
     try {
       const jsonMatch = responseText.match(/```json\s*([\s\S]*?)```/);
-      const jsonStr = jsonMatch ? jsonMatch[1] : responseText;
+      let jsonStr: string;
+      if (jsonMatch) {
+        jsonStr = jsonMatch[1];
+      } else {
+        const braceMatch = responseText.match(/\{[\s\S]*\}/);
+        jsonStr = braceMatch ? braceMatch[0] : responseText;
+      }
       feedbackResult = JSON.parse(jsonStr.trim());
     } catch {
       return NextResponse.json(
@@ -72,7 +78,30 @@ export async function POST(
       );
     }
 
-    // 6. Review + Feedback 저장
+    // 6. 원문에 없는 hallucinated 상투어 필터링
+    if (feedbackResult.detectedCliches?.length > 0) {
+      const original = content.trim();
+      feedbackResult.detectedCliches = feedbackResult.detectedCliches.filter(
+        (cliche) => {
+          if (original.includes(cliche)) return true;
+          // 한국어 어간 매칭: "좋다" → "좋" 으로 어미 제거 후 검색
+          const stem = cliche.endsWith("다") ? cliche.slice(0, -1) : cliche;
+          if (stem.length >= 2 && original.includes(stem)) return true;
+          // 띄어쓰기 변형: "너무좋다" vs "너무 좋다"
+          const noSpace = cliche.replace(/\s/g, "");
+          const contentNoSpace = original.replace(/\s/g, "");
+          if (contentNoSpace.includes(noSpace)) return true;
+          if (noSpace.endsWith("다")) {
+            const noSpaceStem = noSpace.slice(0, -1);
+            if (noSpaceStem.length >= 2 && contentNoSpace.includes(noSpaceStem))
+              return true;
+          }
+          return false;
+        }
+      );
+    }
+
+    // 7. Review + Feedback 저장
     const review = await prisma.review.create({
       data: {
         content: content.trim(),
@@ -113,7 +142,7 @@ export async function POST(
       });
     }
 
-    // 7. 감지된 상투어 usageCount 업데이트
+    // 8. 감지된 상투어 usageCount 업데이트
     if (feedbackResult.detectedCliches && feedbackResult.detectedCliches.length > 0) {
       for (const cliche of feedbackResult.detectedCliches) {
         await prisma.cliche.updateMany({

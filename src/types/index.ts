@@ -72,6 +72,42 @@ export interface AnalysisSummary {
   recentImprovement: number | null;
 }
 
+// AI 종합 진단 타입
+export interface DiagnosisResult {
+  overallDiagnosis: string;
+  strengthAnalysis: string;
+  weaknessAnalysis: string;
+  clichePatternAnalysis: string;
+  growthAnalysis: string;
+  improvementPlan: ImprovementItem[];
+  rewriteExamples: RewriteExample[];
+}
+
+export interface ImprovementItem {
+  priority: number;
+  area: string;
+  currentState: string;
+  targetState: string;
+  actionSteps: string[];
+}
+
+export interface RewriteExample {
+  original: string;
+  improved: string;
+  explanation: string;
+}
+
+export interface DiagnosisContext {
+  summary: AnalysisSummary;
+  recentReviews: {
+    content: string;
+    artistName: string | null;
+    albumName: string | null;
+    overallScore: number;
+    weakestArea: string;
+  }[];
+}
+
 // API 응답 타입
 export interface ApiResponse<T> {
   success: boolean;
