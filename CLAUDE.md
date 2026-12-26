@@ -3,6 +3,11 @@
 ## 프로젝트 개요
 음악 리뷰 피드백 도우미 - 네이버 블로그 앨범 감상 리뷰 품질 체크 도구
 
+## 진행 중인 작업: 블로그 리뷰 온톨로지 (먼저 읽기)
+- 인수인계 문서: `docs/blog-ontology.md` (목표, 설계, 현재 상태, 다음 할 일 전부)
+- 스크립트: `scripts/blog/` (crawl → parse → extract), 데이터: `data/blog/`
+- 앱 DB 백업: `data/app-db-export.json` (`node scripts/export-db.mjs --import`로 복원)
+
 ## 효과적인 작업 방식
 
 ### 1. 기존 프로젝트 패턴 먼저 탐색
@@ -39,7 +44,7 @@
 - 프롬프트에 한국어 응답 명시
 
 ## 기술 규칙
-- Gemini SDK 싱글톤: `src/lib/gemini.ts` (globalThis 패턴)
+- Gemini SDK 싱글톤: `src/lib/gemini.ts` (globalThis 패턴), 모델은 `gemini-3.8-flash` (2.0 Flash 종료됨)
 - Prisma 싱글톤: `src/lib/prisma.ts` (BetterSQLite3 어댑터)
 - 모든 API: `ApiResponse<T>` 타입 (`{ success, data?, error? }`)
 - 스키마 변경 후: `npx prisma migrate dev` → `npx prisma generate`

@@ -1,0 +1,979 @@
+{
+  "224520597860#1": {
+    "artist": "김도언",
+    "album": "SLAPSTICK",
+    "descriptors": [
+      {
+        "phrase": "장점을 십분 살린",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "게임 음악",
+        "targetType": "genre",
+        "relation": "similar",
+        "evidence": "게임 음악처럼 상호작용을 표현할 수 있다는"
+      }
+    ],
+    "emotions": [],
+    "listeningContext": null,
+    "keyClaim": "전자음악으로는 게임 음악처럼 상호작용을 표현할 수 있다는 장점을 십분 살린 앨범이었어요.",
+    "_droppedPhrases": []
+  },
+  "224486375741#5": {
+    "artist": "iza tkm",
+    "album": "i Music Listen",
+    "descriptors": [
+      {
+        "phrase": "거칠지만 어리숙하진 않은 사운드들",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "앨범 커버력이 꽤 좋다고",
+        "aspect": "구성/흐름",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "귀를 확 사로잡는 트랙까지는 없었어요",
+        "aspect": "청취 경험",
+        "polarity": "negative"
+      }
+    ],
+    "comparisons": [],
+    "emotions": [
+      "아쉬움",
+      "만족"
+    ],
+    "listeningContext": null,
+    "keyClaim": "거칠지만 어리숙하진 않은 사운드와 앨범 커버력은 꽤 좋았으나 귀를 확 사로잡는 트랙까지는 없었다.",
+    "_droppedPhrases": []
+  },
+  "224446925964#3": {
+    "artist": "Alvvays",
+    "album": "Blue Rev",
+    "descriptors": [
+      {
+        "phrase": "조금 더 청량하게",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "탄산감 있게",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "자극적이게",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "특유의 톤과 분위기가 뻔하지 않게 잘 살아있습니다",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [],
+    "emotions": [
+      "청량감",
+      "만족감"
+    ],
+    "listeningContext": null,
+    "keyClaim": "Alvvays 특유의 톤과 분위기가 조금 더 청량하고 탄산감 있게, 뻔하지 않게 잘 살아있다.",
+    "_droppedPhrases": []
+  },
+  "224408787159#5": {
+    "artist": "Jungle",
+    "album": "Sunshine",
+    "descriptors": [
+      {
+        "phrase": "세련되고 부담스럽지 않은 사운드",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "다른 감상이 잘 느껴지지 않습니다",
+        "aspect": "청취 경험",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "비교적 무색무취로 들리는",
+        "aspect": "청취 경험",
+        "polarity": "negative"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "팝",
+        "targetType": "genre",
+        "relation": "similar",
+        "evidence": "제가 팝을 선호하지 않는 이유랑 비슷한 이유로 비교적 무색무취로 들리는 앨범입니다."
+      }
+    ],
+    "emotions": [
+      "아쉬움",
+      "지루함"
+    ],
+    "listeningContext": null,
+    "keyClaim": "정글다운 세련된 사운드이나 별다른 감상이 느껴지지 않는 비교적 무색무취한 앨범이다.",
+    "_droppedPhrases": []
+  },
+  "224382407128#5": {
+    "artist": "Prince",
+    "album": "Parade",
+    "descriptors": [
+      {
+        "phrase": "조금 아쉬워지는 면",
+        "aspect": "구성/흐름",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "정말 근사한 트랙들",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "도구처럼 쓰이는 음악",
+        "aspect": "구성/흐름",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "넘어갈 트랙도 좀 있었다",
+        "aspect": "구성/흐름",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "진짜.. 좋은 노래",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "Tron: Legacy",
+        "targetType": "album",
+        "relation": "similar",
+        "evidence": "필름 사운드트랙을 앨범으로 쭉 듣는 것은 조금 아쉬워지는 면이 있나 봐요. Tron: Legacy도 그랬고요."
+      }
+    ],
+    "emotions": [
+      "아쉬움"
+    ],
+    "listeningContext": null,
+    "keyClaim": "필름 사운드트랙이라 도구처럼 쓰이거나 넘어갈 트랙이 있어 아쉽지만, Kiss 같은 정말 근사한 트랙도 있다.",
+    "_droppedPhrases": []
+  },
+  "224308593662#2": {
+    "artist": "Prince",
+    "album": "Purple Rain",
+    "descriptors": [
+      {
+        "phrase": "들으면 바로 이 사람이구나 싶은 사운드",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "기교 넘치는 보컬",
+        "aspect": "보컬",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "소울/펑크의 그루브",
+        "aspect": "리듬/그루브",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "아주 좋은 멜로디",
+        "aspect": "멜로디",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "쉽고 재미있는 청취 경험",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "6-70년대의 위대한 락 음악들",
+        "targetType": "scene",
+        "relation": "influenced_by",
+        "evidence": "프린스의 음악은 6-70년대의 위대한 락 음악들에서 발견할 수 있는 좋은 특징들 위에 기교 넘치는 보컬이 쌓여있고"
+      }
+    ],
+    "emotions": [
+      "재미",
+      "감탄"
+    ],
+    "listeningContext": null,
+    "keyClaim": "독창적인 사운드와 기교 넘치는 보컬, 소울/펑크 그루브의 신스와 좋은 멜로디가 어우러져 쉽고 재미있는 청취 경험을 선사한다.",
+    "_droppedPhrases": []
+  },
+  "224245761421#2": {
+    "artist": "Robyn",
+    "album": "Sexistential",
+    "descriptors": [
+      {
+        "phrase": "댄스플로우에 미쳐있는",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "여전히 직설적이고",
+        "aspect": "가사/메시지",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "욕망에 솔직한 마음",
+        "aspect": "가사/메시지",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "정제된 클럽음악",
+        "aspect": "사운드/프로덕션",
+        "polarity": "neutral"
+      },
+      {
+        "phrase": "Y2K 클럽 감성을 담은 팝 음악",
+        "aspect": "장르/스타일",
+        "polarity": "neutral"
+      }
+    ],
+    "comparisons": [],
+    "emotions": [],
+    "listeningContext": null,
+    "keyClaim": "욕망에 솔직한 마음을 상대적으로 정제된 클럽 음악과 Y2K 클럽 감성의 팝 음악으로 풀어낸 복귀작이다.",
+    "_droppedPhrases": []
+  },
+  "224190801755#4": {
+    "artist": "Omega Sapien",
+    "album": "Leader",
+    "descriptors": [
+      {
+        "phrase": "새로운 시도를 하고 있다는 것",
+        "aspect": "장르/스타일",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "대답이 아니오라고 나올 것 같습니다",
+        "aspect": "청취 경험",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "집요한 결과물까지는 아닌 것 같아요",
+        "aspect": "사운드/프로덕션",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "골 때린다.. 하면서 재밌게 들은 트랙",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "뽕",
+        "targetType": "album",
+        "relation": "worse_than",
+        "evidence": "아쉽게도 <뽕>처럼 집요한 결과물까지는 아닌 것 같아요."
+      }
+    ],
+    "emotions": [
+      "아쉬움",
+      "흥미"
+    ],
+    "listeningContext": null,
+    "keyClaim": "새로운 시도와 재밌는 트랙들은 돋보이나, <뽕>처럼 집요한 결과물까지는 도달하지 못해 아쉽다.",
+    "_droppedPhrases": []
+  },
+  "224142405364#4": {
+    "artist": "혁오",
+    "album": "24 : How to find true love and happiness",
+    "descriptors": [
+      {
+        "phrase": "구별되는 점이 있다고 보긴 어렵지만",
+        "aspect": "구성/흐름",
+        "polarity": "neutral"
+      },
+      {
+        "phrase": "수작",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "좋은 평가를 할 만하다고",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "평화로운 혁오",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "달려가는 혁오",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "23",
+        "targetType": "album",
+        "relation": "same_artist_other_work",
+        "evidence": "전작 <23> 속 Tomboy의 메가 히트 이후 부담스러울 수도 있음에도 다음 앨범을 수작으로 툭 뱉어낸 것만으로도"
+      },
+      {
+        "target": "Tomboy",
+        "targetType": "track",
+        "relation": "same_artist_other_work",
+        "evidence": "전작 <23> 속 Tomboy의 메가 히트 이후 부담스러울 수도 있음에도 다음 앨범을 수작으로 툭 뱉어낸 것만으로도"
+      }
+    ],
+    "emotions": [
+      "만족감",
+      "호감"
+    ],
+    "listeningContext": "평화로운 혁오와 달려가는 혁오를 돌아가면서 듣고 싶을 때",
+    "keyClaim": "전작의 메가 히트 이후 부담스러운 상황에서도 수작을 툭 뱉어낸 것만으로도 좋은 평가를 할 만한 앨범이다.",
+    "_droppedPhrases": []
+  },
+  "224086835819#5": {
+    "artist": "POiSON GiRL FRiEND",
+    "album": "MELTING MOMENT",
+    "descriptors": [
+      {
+        "phrase": "범상치 않은 목소리와 표현력",
+        "aspect": "보컬",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "가까이하면 잘못될 것 같은 분위기",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "트랙이 좀 불필요하게 긴 부분",
+        "aspect": "구성/흐름",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "집중도를 줄이는 요소",
+        "aspect": "청취 경험",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "트립 합의 매력",
+        "aspect": "장르/스타일",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [],
+    "emotions": [
+      "긴장감",
+      "아쉬움"
+    ],
+    "listeningContext": null,
+    "keyClaim": "가까이하면 잘못될 것 같은 분위기와 보컬이 매력적이지만 긴 트랙으로 인해 집중도가 다소 떨어져도, 부담 없이 들으면 충분히 괜찮은 EP이다.",
+    "_droppedPhrases": []
+  },
+  "224061928438#6": {
+    "artist": "김정미",
+    "album": "Now",
+    "descriptors": [
+      {
+        "phrase": "한국의 고유한 정서",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "사이키델릭하다",
+        "aspect": "장르/스타일",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "참 독특하네요",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "고유한 멋이 어떠한 것인지 잘 담겨 있어요",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "아름다운 멜로디와 감정선",
+        "aspect": "멜로디",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "여러 생각을 불러일으켜요",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [],
+    "emotions": [
+      "감탄",
+      "여운"
+    ],
+    "listeningContext": null,
+    "keyClaim": "한국의 고유한 정서와 사이키델릭이 어우러진 신중현과 김정미의 고유한 멋이자 여전히 통할 아름다운 멜로디와 감정선이다.",
+    "_droppedPhrases": []
+  },
+  "224045583324#6": {
+    "artist": "JAY-Z, Kanye West",
+    "album": "Watch The Throne",
+    "descriptors": [
+      {
+        "phrase": "클래식이 되어버린 비트들",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "명불허전인 JAY-Z의 랩",
+        "aspect": "랩/딜리버리",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "특별한 색깔이 없다는 점이 아쉬운",
+        "aspect": "장르/스타일",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "히트 싱글들은 정말 엄청나지만",
+        "aspect": "구성/흐름",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "앨범으로써는 아쉬웠어요",
+        "aspect": "구성/흐름",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "정말 어마어마한 싱글",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "특별한 케미스트리",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "My Beautiful and Dark Fantasy",
+        "targetType": "album",
+        "relation": "similar",
+        "evidence": "My Beautiful and Dark Fantasy의 후속작처럼 나와버려서 오히려 특별한 색깔이 없다는 점이 아쉬운 앨범이에요."
+      },
+      {
+        "target": "Blueprint",
+        "targetType": "album",
+        "relation": "contrast",
+        "evidence": "기대했던 Blueprint 맛의 노래가 너무 없어요."
+      }
+    ],
+    "emotions": [
+      "아쉬움",
+      "감탄"
+    ],
+    "listeningContext": null,
+    "keyClaim": "비트와 랩, 히트 싱글들은 정말 엄청나지만 앨범으로써는 전작들의 그늘에 가려 특별한 색깔이 아쉬운 앨범이다.",
+    "_droppedPhrases": []
+  },
+  "224013253217#6": {
+    "artist": "Jane Remover",
+    "album": "Revengeseekerz",
+    "descriptors": [
+      {
+        "phrase": "아주 자극적인 장르",
+        "aspect": "장르/스타일",
+        "polarity": "neutral"
+      },
+      {
+        "phrase": "귀가 아픈 음악",
+        "aspect": "사운드/프로덕션",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "중독성이 아주 강력한",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "강렬하게 귀를 사로잡는 스타",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "가끔 땡기게 하는 매력",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "귀를 정말 얼얼하게 하면서",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "귀를 초기화 시키는 듯한 그 느낌",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "하이퍼팝",
+        "targetType": "genre",
+        "relation": "influenced_by",
+        "evidence": "이 장르는 하이퍼팝의 영향을 받아"
+      },
+      {
+        "target": "Skrillex",
+        "targetType": "artist",
+        "relation": "similar",
+        "evidence": "과거 EDM의 전성기 속 Dubstep이라는 강렬한 맛에서 Skrillex가 있었던 것처럼, 이 Digicore 중에서도 특히 강렬하게 귀를 사로잡는 스타는 단연 Jane Remover인 것 같아요."
+      },
+      {
+        "target": "Dubstep",
+        "targetType": "genre",
+        "relation": "similar",
+        "evidence": "과거 EDM의 전성기 속 Dubstep이라는 강렬한 맛에서 Skrillex가 있었던 것처럼"
+      }
+    ],
+    "emotions": [
+      "얼얼함",
+      "개운함",
+      "매력"
+    ],
+    "listeningContext": null,
+    "keyClaim": "Digicore를 특별히 좋아하지는 않지만, Jane Remover의 음악은 귀를 얼얼하게 하면서 초기화시키는 듯한 강렬한 중독성과 매력이 있다.",
+    "_droppedPhrases": [
+      "전자음을 굉장히 강렬하게 사용하는"
+    ]
+  },
+  "223851373095#6": {
+    "artist": "롤러코스터",
+    "album": "일상다반사",
+    "descriptors": [
+      {
+        "phrase": "정말 멋진 애시드 재즈 앨범",
+        "aspect": "장르/스타일",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "높은 이해도를 바탕으로 한",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "듣기 편한 애시드 재즈",
+        "aspect": "장르/스타일",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "사운드 샘플로 국악기를 사용",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "화성과 사운드에서 모두 재미를",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "멜로디와 음색도 갖춘",
+        "aspect": "멜로디",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "멋진 앨범",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "자미로콰이",
+        "targetType": "artist",
+        "relation": "reminds_of",
+        "evidence": "90년대 말 자미로콰이가 크게 인지도를 넓힌 장르인데, 2000년대 초반에 우리나라에서 정말 멋진 애시드 재즈 앨범이 나온 적이 있어요."
+      },
+      {
+        "target": "윤상",
+        "targetType": "artist",
+        "relation": "similar",
+        "evidence": "윤상 맛의 음악을 좋아하시는 분들이라면 꼭 한 번 시도해보세요!"
+      }
+    ],
+    "emotions": [
+      "감탄",
+      "흥미"
+    ],
+    "listeningContext": null,
+    "keyClaim": "롤러코스터의 이번 앨범은 높은 이해도를 바탕으로 한 듣기 편한 애시드 재즈이자, 화성·사운드·멜로디·음색을 두루 갖춘 멋진 앨범이다.",
+    "_droppedPhrases": []
+  },
+  "224517569312#1": {
+    "artist": "IDIOTAPE",
+    "album": "SUBHUMAN",
+    "descriptors": [
+      {
+        "phrase": "유니크한 악기 조합",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "좀 더 어반해졌고",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "섬세해졌어요",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "검고 기계적이고 폭발적인 에너지",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "오디오가 좋으면 좋을수록 더 섬세하게 받아들일 여지",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [],
+    "emotions": [],
+    "listeningContext": null,
+    "keyClaim": "유니크한 악기 조합과 폭발적인 에너지를 유지하면서도 한층 더 어반하고 섬세해진 사운드를 선보인다.",
+    "_droppedPhrases": []
+  },
+  "224129498542#5": {
+    "artist": "Skrillex",
+    "album": "F*** U Skrillex...",
+    "descriptors": [
+      {
+        "phrase": "매력적인 전자음악의 아이디어들",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "늘 보여주고 증명하는",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "재밌는 DJ 파티를 들은 듯한 느낌",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [],
+    "emotions": [
+      "즐거움",
+      "흥미"
+    ],
+    "listeningContext": null,
+    "keyClaim": "매력적인 전자음악의 아이디어를 증명하며 재밌는 DJ 파티를 들은 듯한 느낌을 주는 앨범이다.",
+    "_droppedPhrases": []
+  },
+  "224128417272#13": {
+    "artist": "바이 바이 배드맨",
+    "album": "Bad Timing",
+    "descriptors": [
+      {
+        "phrase": "몽환적인 정서",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "직설적인 어조",
+        "aspect": "가사/메시지",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "슈게이징까지 다루는",
+        "aspect": "장르/스타일",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "근사한 사운드",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "올해 한국 인디 락 중 최고",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "한국 인디 락",
+        "targetType": "scene",
+        "relation": "better_than",
+        "evidence": "올해 한국 인디 락 중 최고"
+      }
+    ],
+    "emotions": [
+      "감탄",
+      "만족"
+    ],
+    "listeningContext": null,
+    "keyClaim": "기존의 몽환적인 정서에 직설적인 어조와 슈게이징까지 다룬 근사한 사운드로 올해 한국 인디 락 중 최고다.",
+    "_droppedPhrases": []
+  },
+  "223831088631#5": {
+    "artist": "Oklou",
+    "album": "choke enough",
+    "descriptors": [
+      {
+        "phrase": "독특한 Alt-Pop 앨범",
+        "aspect": "장르/스타일",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "신비하고 몽환적인 분위기",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "꽤나 충격적이었어요",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "Lo-Fi",
+        "targetType": "genre",
+        "relation": "contrast",
+        "evidence": "제 기준에는 귀에 듣기 편한 소리를 만들기 위해서는 Lo-Fi를 사용해 모닥불이 있는 듯한 사운드이거나"
+      },
+      {
+        "target": "슈게이징",
+        "targetType": "genre",
+        "relation": "contrast",
+        "evidence": "슈게이징처럼 노이즈를 사용해 혼돈 속 편안함을 제공하거나"
+      },
+      {
+        "target": "포크",
+        "targetType": "genre",
+        "relation": "contrast",
+        "evidence": "포크처럼 음악을 이루는 요소가 상당히 적어지는 방법이 있다고 생각했는데"
+      }
+    ],
+    "emotions": [
+      "충격",
+      "신기함"
+    ],
+    "listeningContext": null,
+    "keyClaim": "투명한 '물'처럼 신비롭고 몽환적인 사운드로 귀를 편안하게 해주는 독특하고 충격적인 Alt-Pop 앨범이다.",
+    "_droppedPhrases": []
+  },
+  "224180610377#1": {
+    "artist": "Tyler The Creator",
+    "album": "Flower Boy",
+    "descriptors": [
+      {
+        "phrase": "부드러운 팝 감성을 선보였다",
+        "aspect": "분위기/감정",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "'인디 팝' 감성을 독창적으로 잘 담아냈다",
+        "aspect": "장르/스타일",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "스트리밍 에라를 충분히 상징할 만한 앨범",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "과감하지만 꼼꼼하게 쌓인 사운드",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "좋은 멜로디 감각을 지녔음을 증명",
+        "aspect": "멜로디",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "가장 내면적이고 자아 성찰적인 앨범",
+        "aspect": "가사/메시지",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "'팝'을 만들 줄 아는 괴짜 사운드",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "전혀 귀에 거슬리는 것이 없이 자연스러웠다",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "아름다운 멜로디를 지닌 트랙",
+        "aspect": "멜로디",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "호러 영화 같은 연출이 담긴 날카로운 신스",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "Outro에서 나오는 트랙이 조금 길다는 게 아쉬운 부분",
+        "aspect": "구성/흐름",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "곡 하나의 완결성이 특이하게 좋다",
+        "aspect": "구성/흐름",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "The Internet",
+        "targetType": "artist",
+        "relation": "influenced_by",
+        "evidence": "기타 사운드를 펑키하면서도 칠하게 만드는 데는 The Internet의 영향을 충분히 받은 것으로 보인다."
+      },
+      {
+        "target": "Frank Ocean",
+        "targetType": "artist",
+        "relation": "influenced_by",
+        "evidence": "현악기를 스토리텔링처럼 사용하는 것은 프랭크에게서 충분히 영향받았을 것으로 보이고"
+      },
+      {
+        "target": "Blonde",
+        "targetType": "album",
+        "relation": "influenced_by",
+        "evidence": "이 자세 또한 당시 Blonde를 만든 Frank의 영향을 받지 않았다고 볼 수 없다."
+      },
+      {
+        "target": "Chromakopia",
+        "targetType": "album",
+        "relation": "same_artist_other_work",
+        "evidence": "이 앨범은 Chromakopia 이전에 가장 내면적이고 자아 성찰적인 앨범이기도 한데"
+      },
+      {
+        "target": "IGOR",
+        "targetType": "album",
+        "relation": "same_artist_other_work",
+        "evidence": "후에 IGOR의 핵심 아이디어인 보컬 튜닝이 멋들어지게 담긴 트랙."
+      }
+    ],
+    "emotions": [
+      "즐거움",
+      "만족"
+    ],
+    "listeningContext": null,
+    "keyClaim": "Flower Boy는 타일러의 부드러운 팝 감성과 좋은 멜로디 감각을 독창적으로 담아내며 스트리밍 에라를 상징하는 앨범이자 음악적 변곡점이 되었다.",
+    "_droppedPhrases": []
+  },
+  "223788595606#1": {
+    "artist": "G-DRAGON",
+    "album": "Übermensch",
+    "descriptors": [
+      {
+        "phrase": "GD가 돌아왔다는 맥락이 앨범의 가장 큰 장점",
+        "aspect": "아티스트/맥락",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "띵곡이 존재하지는 않았던",
+        "aspect": "청취 경험",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "무난한 지디표 케이팝",
+        "aspect": "장르/스타일",
+        "polarity": "neutral"
+      },
+      {
+        "phrase": "멜로디가 개쩌는 노래는 아닌 것 같아요",
+        "aspect": "멜로디",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "흥미로운 비트와 트랙",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "시너지가 잘 나지는 않았던 것 같아요",
+        "aspect": "사운드/프로덕션",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "꽤 만족스러운 곡",
+        "aspect": "청취 경험",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "딥하고 런웨이가 생각나는 비트",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      },
+      {
+        "phrase": "보컬이 너무 묻히는 것 같아서 아쉽네요",
+        "aspect": "보컬",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "약간 부담스럽다는 인상",
+        "aspect": "청취 경험",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "앨범의 유기성은 앞에서도 딱히 있지는 않았지만",
+        "aspect": "구성/흐름",
+        "polarity": "negative"
+      },
+      {
+        "phrase": "새로운 사운드를 사용한 비트",
+        "aspect": "사운드/프로덕션",
+        "polarity": "positive"
+      }
+    ],
+    "comparisons": [
+      {
+        "target": "RM의 솔로 앨범",
+        "targetType": "album",
+        "relation": "similar",
+        "evidence": "2세대의 GD와 3세대의 RM의 솔로 앨범에 모두 앤더슨 팩이 등장한다는 점은 흥미로웠지만"
+      },
+      {
+        "target": "그XX",
+        "targetType": "track",
+        "relation": "reminds_of",
+        "evidence": "그XX 가 생각나는 멜로디에 그동안 잘 듣지 못했던 하우스의 소스가 꾸준히 들리는 노래에요."
+      },
+      {
+        "target": "Cafe",
+        "targetType": "track",
+        "relation": "contrast",
+        "evidence": "Cafe의 정반대 편에 있는 노래 같아요."
+      }
+    ],
+    "emotions": [
+      "아쉬움",
+      "신선함"
+    ],
+    "listeningContext": "스포티파이가 아니라 애플 뮤직, 유튜브, 멜론으로도 들어봄",
+    "keyClaim": "GD의 귀환과 부분적인 신선함은 반갑지만, 'GD답다'고 할 만한 확실한 띵곡과 앨범의 유기성이 부족해 아쉽다.",
+    "_droppedPhrases": []
+  }
+}

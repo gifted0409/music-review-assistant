@@ -1,4 +1,4 @@
-import type { Research } from "@/types";
+import type { Research, DiagnosisContext } from "@/types";
 
 interface PromptContext {
   cliches: { expression: string; alternative: string | null }[];
@@ -61,6 +61,11 @@ ${ctx.research.keyThemes ? `- 핵심 테마: ${ctx.research.keyThemes}` : ""}
 ## 감지해야 할 상투어 목록
 ${clicheList}
 
+**중요: detectedCliches 규칙**
+- 위 목록의 표현 중 리뷰 원문에 정확히 또는 유사하게 포함된 것만 감지
+- 원문에 없는 표현은 절대 포함 금지
+- 유사 표현 예: 원문 "너무 좋았다" → "너무 좋다"로 감지 가능. 원문에 해당 의미 자체가 없으면 감지 안 함
+
 ${researchContext}
 
 ## 응답 형식
@@ -77,14 +82,24 @@ ${researchContext}
   "overallScore": <소수점 한자리 평균>,
   "specificityComment": "<한국어 피드백, 2-3문장>",
   "musicalElementComment": "<한국어 피드백, 2-3문장>",
-  "clicheComment": "<한국어 피드백, 감지된 상투어와 대안 포함, 2-3문장>",
+  "clicheComment": "<감지된 각 상투어마다: '\"원문 표현\" → \"리뷰 맥락에 맞는 대안\" (이유)' 형식으로 제시. 상투어 없으면: '상투어가 감지되지 않았습니다. 독창적 표현이 돋보입니다.'>",
   "structureComment": "<한국어 피드백, 2-3문장>",
   "personalStoryComment": "<한국어 피드백, 2-3문장>",
   "overallComment": "<종합 피드백, 3-4문장. 잘한 점 + 개선점>",
-  "detectedCliches": ["감지된 상투어1", "상투어2"],
-  "suggestions": ["개선 제안1", "개선 제안2", "개선 제안3"]
+  "detectedCliches": ["리뷰 원문에서 실제로 발견된 상투어만 포함. 원문에 없는 표현 절대 포함 금지"],
+  "suggestions": [
+    "리뷰 원문의 특정 문장을 인용하고 → 구체적으로 리라이팅한 대안 문장을 제시. 형식: '\"원문 문장\" → \"개선 문장\" (개선 이유)'",
+    "두 번째 개선 제안도 동일한 형식",
+    "세 번째 개선 제안도 동일한 형식"
+  ]
 }
-\`\`\``;
+\`\`\`
+
+## 개선 제안(suggestions) 작성 원칙
+- 반드시 리뷰 원문에서 실제 문장을 인용하여 "원문 → 개선안" 형식으로 제시하세요
+- 추상적인 조언(예: "구체적으로 쓰세요")은 금지. 실제 리라이팅된 문장을 보여주세요
+- 각 제안은 서로 다른 평가 기준(구체성, 음악적 요소, 상투어, 구조, 개인 스토리)을 다뤄주세요
+- 개선 이유를 간결하게 포함하세요`;
 }
 
 export function buildResearchSystemPrompt(): string {
@@ -111,4 +126,64 @@ export function buildResearchSystemPrompt(): string {
   "keyThemes": "앨범의 핵심 음악적 특징/테마 3-5개를 쉼표로 구분",
   "confidence": "high 또는 medium 또는 low - 제공된 정보와 당신의 지식을 종합한 응답의 전반적 신뢰도"
 }`;
+}
+
+export function buildDiagnosisPrompt(context: DiagnosisContext): string {
+  const { summary, recentReviews } = context;
+
+  const statsSection = `## 통계 요약
+- 총 리뷰 수: ${summary.totalReviews}개
+- 평균 점수: 구체성 ${summary.averageScores.specificity}, 음악적 요소 ${summary.averageScores.musicalElement}, 상투어 ${summary.averageScores.cliche}, 구조 ${summary.averageScores.structure}, 개인 스토리 ${summary.averageScores.personalStory}, 종합 ${summary.averageScores.overall} (각 5점 만점)
+- 가장 강한 항목: ${summary.strongestCriterion}
+- 가장 약한 항목: ${summary.weakestCriterion}
+- 자주 사용한 상투어: ${summary.topCliches.length > 0 ? summary.topCliches.map((c) => `"${c.expression}"(${c.count}회)`).join(", ") : "없음"}
+- 성장률: ${summary.recentImprovement !== null ? `${summary.recentImprovement > 0 ? "+" : ""}${summary.recentImprovement}` : "데이터 부족"}`;
+
+  const reviewsSection = recentReviews.length > 0
+    ? `## 최근 리뷰 원문 (최대 5개)\n${recentReviews.map((r, i) => `### 리뷰 ${i + 1}${r.artistName ? ` - ${r.artistName}` : ""}${r.albumName ? ` "${r.albumName}"` : ""}\n- 종합 점수: ${r.overallScore}/5\n- 가장 약한 영역: ${r.weakestArea}\n- 내용: "${r.content}"`).join("\n\n")}`
+    : "";
+
+  return `당신은 한국어 음악 리뷰 글쓰기 코치입니다. 사용자의 리뷰 통계와 실제 리뷰 원문을 분석하여 종합 진단을 제공합니다.
+
+${statsSection}
+
+${reviewsSection}
+
+## 분석 원칙
+1. **패턴 해석**: "점수가 낮다"가 아닌, 원문에서 근거를 들어 "왜 낮은지" 설명
+2. **구체적 대안**: 추상적 조언이 아닌, 실제 리뷰 문장을 리라이팅하여 예시 제공
+3. **단계적 개선**: 우선순위를 매겨서 가장 효과 큰 것부터 제안
+4. **격려와 균형**: 강점을 먼저 인정한 후 개선점 제시
+5. **블로그 맥락**: 네이버 블로그 200-300자 앨범 감상 리뷰 포맷을 고려
+
+## 응답 형식
+반드시 아래 JSON 형식으로만 응답하세요. 다른 텍스트를 포함하지 마세요.
+
+\`\`\`json
+{
+  "overallDiagnosis": "전반적 글쓰기 역량 진단 (3-5문장, 현재 수준과 특징 요약)",
+  "strengthAnalysis": "강점 분석 (2-3문장, 구체적 근거 포함)",
+  "weaknessAnalysis": "약점 분석 (2-3문장, 원문 근거 포함)",
+  "clichePatternAnalysis": "상투어 사용 패턴 해석 (2-3문장, 왜 이 표현을 반복하는지 분석)",
+  "growthAnalysis": "성장 추이 해석 (2-3문장, 성장률 데이터 기반)",
+  "improvementPlan": [
+    {
+      "priority": 1,
+      "area": "개선 영역명",
+      "currentState": "현재 상태 설명",
+      "targetState": "목표 상태 설명",
+      "actionSteps": ["실행 방법 1", "실행 방법 2"]
+    }
+  ],
+  "rewriteExamples": [
+    {
+      "original": "리뷰에서 발췌한 원본 문장",
+      "improved": "개선된 문장",
+      "explanation": "왜 이렇게 고쳤는지 설명"
+    }
+  ]
+}
+\`\`\`
+
+improvementPlan은 3-5개, rewriteExamples는 2-3개를 포함하세요.`;
 }
